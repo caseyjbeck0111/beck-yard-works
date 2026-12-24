@@ -40,6 +40,15 @@
   a { color: var(--green); }
   img, svg { max-width: 100%; }
   .wrap { width: min(1040px, 100% - 32px); margin: 0 auto; }
+  .notice-bar {
+    background: #f2b544;
+    color: #1c241f;
+    text-align: center;
+    padding: 10px 12px;
+    font-size: .96rem;
+    font-weight: 700;
+    line-height: 1.35;
+  }
   header.top {
     background: var(--green);
     color: #fff;
@@ -155,6 +164,10 @@
 </style>
 </head>
 <body>
+
+<div class="notice-bar" role="status">
+  <div class="wrap">Winter Notice: We are currently only taking orders for snow and ice removal.</div>
+</div>
 
 <header class="top">
   <div class="wrap">
